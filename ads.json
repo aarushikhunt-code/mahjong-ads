@@ -47,6 +47,11 @@
     "min_seconds_in_background": 30
   },
 
+  "meta": {
+    "app_id": "",
+    "client_token": ""
+  },
+
   "tracking": {
     "firebase_ad_revenue": true,
     "meta_ad_revenue": true,

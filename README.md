@@ -25,6 +25,7 @@ Edit `ads.json`, commit and push. Players pick up the change the next time they 
 | `rewarded.max_per_attempt` | Rewarded ads allowed per attempt at a table. |
 | `banner.enabled`, `banner.home` | Banner at the bottom of the home screen. |
 | `app_open.*` | Ad when returning to the app after `min_seconds_in_background`, at most every `min_seconds_between`. |
+| `meta.app_id`, `meta.client_token` | Meta app (developers.facebook.com → your app → Settings → Basic / Advanced). Read at app start; a change applies from the next launch. Empty = Meta off. |
 | `tracking.firebase_ad_revenue` | Send `ad_impression` with value to Firebase (Google Ads tROAS). Turn **off** if AdMob is linked to Firebase, which then reports it automatically, to avoid counting twice. |
 | `tracking.meta_ad_revenue` | Send `AdImpression` with value to Meta (value optimisation). |
 | `tracking.level_events` | Send `level_start` / `level_end` (Firebase) and `fb_mobile_level_achieved` (Meta). |
