@@ -28,4 +28,4 @@ Edit `ads.json`, commit and push. Players pick up the change the next time they 
 | `meta.app_id`, `meta.client_token` | Meta app (developers.facebook.com → your app → Settings → Basic / Advanced). Read at app start; a change applies from the next launch. Empty = Meta off. |
 | `tracking.firebase_ad_revenue` | Send `ad_impression` with value to Firebase (Google Ads tROAS). Turn **off** if AdMob is linked to Firebase, which then reports it automatically, to avoid counting twice. |
 | `tracking.meta_ad_revenue` | Send `AdImpression` with value to Meta (value optimisation). |
-| `tracking.level_events` | Send `level_start` / `level_end` (Firebase) and `fb_mobile_level_achieved` (Meta). |
+| `tracking.level_events` | Player analytics in Firebase: `level_start`, `level_end` (success, seconds, moves, tiles left, undos, hints, shuffles, rewarded ads), `level_retry`, `no_moves`, `chapter_complete`, `theme_unlocked`, `setting_change`, `ad_offer`, `ad_reward`, `ad_full_screen`, `review_prompt`; user properties `play_rules` (zen/tray), `theme`, `journey_level`. Meta gets `fb_mobile_level_achieved`, `fb_mobile_tutorial_completion` and `chapter_complete`. |
