@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "ads_enabled": true,
+  "test_mode": true,
+
+  "android": {
+    "interstitial": "",
+    "rewarded": "",
+    "banner": "",
+    "app_open": ""
+  },
+  "ios": {
+    "interstitial": "",
+    "rewarded": "",
+    "banner": "",
+    "app_open": ""
+  },
+
+  "interstitial": {
+    "enabled": true,
+    "first_after_wins": 3,
+    "every_n_wins": 2,
+    "min_seconds_between": 90,
+    "retry_every_n_fails": 3,
+    "on_journey_win": true,
+    "on_daily_win": true,
+    "on_free_play_win": true
+  },
+
+  "rewarded": {
+    "enabled": true,
+    "extra_continue": true,
+    "extra_undo": true,
+    "extra_hint": true,
+    "extra_shuffle": true,
+    "max_per_attempt": 3
+  },
+
+  "banner": {
+    "enabled": false,
+    "home": true
+  },
+
+  "app_open": {
+    "enabled": false,
+    "min_seconds_between": 300,
+    "min_seconds_in_background": 30
+  },
+
+  "tracking": {
+    "firebase_ad_revenue": true,
+    "meta_ad_revenue": true,
+    "level_events": true
+  }
+}
